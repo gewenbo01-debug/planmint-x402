@@ -1,0 +1,31 @@
+{
+  "name": "planmint-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB Postgres & Supabase EXPLAIN ANALYZE bottleneck parser, CREATE INDEX CONCURRENTLY DDL advisor, and pganalyze ($149/mo) TCO alternative via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "planmint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "postgres",
+    "explain-analyze",
+    "query-optimizer",
+    "index-advisor",
+    "supabase-performance",
+    "pganalyze-alternative",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
