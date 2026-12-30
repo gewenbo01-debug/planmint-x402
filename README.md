@@ -1,5 +1,7 @@
 # PlanMint x402 · Postgres `EXPLAIN ANALYZE` Bottleneck Parser & Index Advisor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-planmint-x402-5b4a0592/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-planmint-x402-5b4a0592)
+
 Zero-DB sub-5ms PostgreSQL & Supabase `EXPLAIN (ANALYZE, BUFFERS)` execution plan parser, `CREATE INDEX CONCURRENTLY` DDL synthesizer, disk-spill `work_mem` calculator, and `pganalyze` ($149/mo) / `Datadog DBM` ($70/host/mo) TCO alternative via x402 (`$0.002` Base USDC), Streamable HTTP MCP, and zero-network CLI.
 
 ## Links
