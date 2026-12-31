@@ -6,7 +6,7 @@ Zero-DB sub-5ms PostgreSQL & Supabase `EXPLAIN (ANALYZE, BUFFERS)` execution pla
 
 - **Live Studio:** [planmint.psyverse.fun](https://planmint.psyverse.fun)
 - **Remote MCP:** `https://planmint.psyverse.fun/mcp`
-- **All-110-Kit Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
+- **All-119-Kit Bundle ($59):** [sovereign-ai.psyverse.fun](https://sovereign-ai.psyverse.fun)
 - **GitHub:** [github.com/gewenbo01-debug/planmint-x402](https://github.com/gewenbo01-debug/planmint-x402)
 - **Unified Payment:** [psyverse.fun/payment](https://psyverse.fun/payment)
 
