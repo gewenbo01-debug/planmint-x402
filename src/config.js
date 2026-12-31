@@ -139,7 +139,7 @@ export const PLANMINT_GUIDES = [
       },
       {
         q: "How much does the self-hosted PlanMint kit cost?",
-        a: "A one-time $19 USDC/USDT or PayPal payment unlocks all 8 MIT source files permanently, or you can unlock All 119 Kits for $59.",
+        a: "A one-time $19 USDC/USDT or PayPal payment unlocks all 8 MIT source files permanently, or you can unlock All 121 Kits for $59.",
       },
     ],
   },

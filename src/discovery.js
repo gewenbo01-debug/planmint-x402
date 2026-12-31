@@ -305,7 +305,7 @@ export function buildLlmsTxt(baseUrl = CANONICAL_URL) {
   - POST ${baseUrl}/api/plan/tco ($0.002)
   - GET ${baseUrl}/api/plan/fixtures ($0.002)
 - Self-Hosted MIT Kit ($19 one-time): ${baseUrl}/#kit
-- All-119-Kit Sovereign AI Bundle ($59): ${HUB_URL}
+- All-121-Kit Sovereign AI Bundle ($59): ${HUB_URL}
 - CLI / stdio MCP: npx -y github:gewenbo01-debug/planmint-x402 --stdio
 
 ## Guides
